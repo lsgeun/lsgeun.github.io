@@ -221,7 +221,6 @@ plugins:
         Home: /
         About: /about
         Timeline: /timeline
-        Tag: /tag
         Help: /help
         GitHub: https://github.com/lsgeun
         LinkedIn: https://www.linkedin.com/in/lsgeun
